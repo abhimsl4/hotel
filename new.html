@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+grid-box{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 5px;
+    background-color: grey;
+}
+
+.box{
+    background-color: red;
+   
+    height: 200px;
+}
+
+.box2{
+    background-color: blueviolet;
+   
+}
+
+@media(max-width:580px){
+    grid-box{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    
+    gap: 8px;
+    background-color: grey;
+} 
+}
+    </style>
+</head>
+
+<body>
+    <grid-box>
+<div class="box"></div>
+<div class="box2"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+    </grid-box>
+</body>
+</html>
